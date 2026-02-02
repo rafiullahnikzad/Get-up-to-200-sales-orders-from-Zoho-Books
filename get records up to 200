@@ -1,0 +1,11 @@
+
+// Get up to 200 sales orders from Zoho Books
+orgId = "783#####5";
+response = invokeurl
+[
+	url :"https://www.zohoapis.com/books/v3/salesorders?organization_id=" + orgId + "&per_page=200"
+	type :GET
+	connection:"zoho_books_nw"
+];
+salesorders = response.get("salesorders");
+info salesorders;
